@@ -1,2 +1,3 @@
 Name: Vivian
 Favorite Subject: Computer Science
+Learning Git is fun!
